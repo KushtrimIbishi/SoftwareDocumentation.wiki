@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Title](#Title-of-my-document)
-2. [My Topic Subtitle] (#my-topic-subtitle) 
+2. [My Subtitle  ](#my-topic-subtitle)
 
 
 # Firewall Self-Service Portal
