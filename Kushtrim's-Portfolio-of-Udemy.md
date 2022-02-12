@@ -8,3 +8,5 @@ Here is my documentation for the FWSSP.
 | col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
+
+![This is PWC Office in London.](https://github.com/KushtrimIbishi/SoftwareDocumentation/blob/main/pwc-london-04.jpg)
