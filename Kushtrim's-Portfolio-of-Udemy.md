@@ -1,4 +1,4 @@
-![This is PWC Office in London.](https://github.com/KushtrimIbishi/SoftwareDocumentation/blob/main/pwc-london-04.jpg)# Firewall Self-Service Portal
+# Firewall Self-Service Portal
 ## Subtitle
 Here is my documentation for the FWSSP.
 
