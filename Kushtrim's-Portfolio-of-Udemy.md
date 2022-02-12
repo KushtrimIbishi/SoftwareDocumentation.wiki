@@ -1,5 +1,5 @@
 # Table of Contents
-1. [My Topic Title] (#Title-of-my-document)
+1. [Title](#Title-of-my-document)
 2. [My Topic Subtitle] (#my-topic-subtitle) 
 
 
